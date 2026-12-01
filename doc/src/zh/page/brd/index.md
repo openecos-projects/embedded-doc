@@ -536,6 +536,20 @@ table.ecos-product-table tr:hover {
           <td>USB-UART, GPIO, I2C, QSPI, JTAG</td>
           <td class="ecos-td-desc">面向 RISC-V SoC 学习和嵌入式原型开发的小型开发板。</td>
         </tr>
+        <tr>
+          <td>
+            <div class="ecos-td-product">
+              <a href="starry-sky-t/v2.0_pico" class="ecos-td-img-link">
+                <img src="../../res/img/brd/starry-sky-t/v1.0/t2 pico/board.webp" class="ecos-td-img" alt="T2 Pico">
+              </a>
+              <a href="starry-sky-t/v2.0_pico" class="ecos-td-name">星空T2 Pico</a>
+            </div>
+          </td>
+          <td>SDRAM: 32MB<br>Flash: 16MB<br>MicroSD</td>
+          <td>SoC 主板</td>
+          <td>USB-UART, GPIO, I2C, QSPI, I2S, SDIO</td>
+          <td class="ecos-td-desc">面向 RISC-V SoC 学习和嵌入式原型开发，提供丰富存储与扩展接口。</td>
+        </tr>
       </tbody>
     </table>
   </div>
