@@ -57,7 +57,8 @@ nav:
     - SDK 3.0（开发中）:
       - SDK 3.0（开发中）: page/sdk/v3.0/index.md
       - 安装: page/sdk/v3.0/install.md
-      - 快速上手: page/sdk/v3.0/quickstart.md
+      - 快速上手（C1）: page/sdk/v3.0/quickstart.md
+      - 快速上手（C2 Pico）: page/sdk/v3.0/quickstart2.md
       - 命令行工具: page/sdk/v3.0/cli.md
       - 工程与配置: page/sdk/v3.0/project.md
       - 应用开发:
