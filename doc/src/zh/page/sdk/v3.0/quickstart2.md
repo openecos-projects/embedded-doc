@@ -2,6 +2,10 @@
 
 本文使用 ECOS SDK 3.0.0 在 C2 Pico 上运行 `hello`。请准备 C2 Pico、HFP-LINK 烧录器及其配套排线、支持传输数据的 USB 线。以下以 Windows 和 WSL 为例。编译在 VS Code 的 Ubuntu 终端中完成，烧录和串口监视在 Windows 中完成。
 
+!!! tip "macOS 用户"
+
+    在 macOS 上无需 WSL 或 VS Code，可直接在终端完成全部流程，参见[星空 C2 Pico 快速上手（macOS）](quickstart2-macos.md)。
+
 ## 安装 SDK 3.0.0
 
 以下以 Windows 上的 WSL 2 和 Ubuntu 24.04 为例。先在 VS Code 中连接 WSL，选择 **终端 → 新建终端**，后面的命令都在 Ubuntu 终端运行。首次安装时，安装器需要联网下载工具链和构建依赖。已安装 SDK 3.0.0 的读者可以直接进行本节最后的验证。参见 [SDK 3.0 安装说明](https://embedded.openecos.com/zh-cn/latest/page/sdk/v3.0/install/)。

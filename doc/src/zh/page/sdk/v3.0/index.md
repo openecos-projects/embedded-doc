@@ -14,7 +14,7 @@
 | 主题 | 页面 |
 | --- | --- |
 | 安装与工具链 | [安装 SDK 3.0](install.md) |
-| 创建、构建、烧录 | [快速上手（C1）](quickstart.md) · [快速上手（C2 Pico）](quickstart2.md) |
+| 创建、构建、烧录 | [快速上手（C1）](quickstart.md) · [快速上手（C2 Pico）](quickstart2.md) · [快速上手（C2 Pico，macOS）](quickstart2-macos.md) |
 | 命令、JSON 输出与自动化 | [`ecos` 命令行工具](cli.md) |
 | 工程结构与配置 | [工程与配置](project.md) |
 | 应用接口总览 | [应用开发](api/index.md) |
