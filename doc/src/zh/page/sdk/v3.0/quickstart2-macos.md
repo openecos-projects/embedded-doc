@@ -152,9 +152,9 @@ ecos monitor --project . --port /dev/cu.usbserial-0001 --baudrate 115200 --timeo
 
 串口参数为 **115200 波特率、8 位数据位、1 位停止位、无校验、无流控**。`--port` 可以省略让 `ecos` 自动探测；只有一个串口时可直接运行 `ecos monitor --project . --timeout 60 --expect "Hello, World!"`。
 
-!!! tip "默认超时"
+!!! tip "超时行为"
 
-    `ecos monitor` 不带 `--timeout` 时默认 10 秒超时。请保留 `--timeout 60`（或更大），并在命令运行期间按一下 C2 Pico 板上的 **RST**。
+    指定 `--expect` 且省略 `--timeout` 时，`ecos monitor` 会在 10 秒后超时退出；如果同时省略 `--expect` 和 `--timeout`，则会持续监听，直到按 `Ctrl-C` 结束。使用 `--expect` 时请显式保留 `--timeout 60`（或更大），并在命令运行期间按一下 C2 Pico 板上的 **RST**。
 
 ![C2 Pico 板卡图，红框和箭头标出板载 RST 复位键和用于串口通信的 Type-C](../../../res/img/sdk/sdk%203.0.0/10-reset-board.webp)
 
@@ -185,7 +185,7 @@ screen /dev/cu.usbserial-0001 115200    # 退出：Ctrl-A 然后 K
 | 访问 `/Volumes/YSYX-HFPLnk` 报 `Operation not permitted` | 在“系统设置 → 隐私与安全性 → 文件和文件夹”中为“终端”开启“可移除卷”权限，或开启“完全磁盘访问权限” |
 | 复制固件后 `STATE.TXT` 仍显示旧提示 | 重新挂载磁盘刷新缓存：`diskutil unmount /Volumes/YSYX-HFPLnk` 后再 `diskutil mount <设备节点>`；或重新插拔 HFP-LINK |
 | `ls` 出现 `RETROS~2.BIN` / `._retrosoc_fw.bin` | `._retrosoc_fw.bin` 是 macOS 生成的 AppleDouble 元数据文件，不影响烧录；重新挂载后可删除 |
-| `ecos monitor` 很快就退出 | 默认超时 10 秒；加上 `--timeout 60`，并在监听运行期间按 RST |
+| `ecos monitor` 很快就退出 | 指定了 `--expect` 但省略 `--timeout` 时默认 10 秒超时；加上 `--timeout 60`，并在监听运行期间按 RST。若同时省略 `--expect` 和 `--timeout`，会持续监听直到按 `Ctrl-C` |
 | 找不到串口或没有输出 | 确认 USB 线支持数据传输且接在 C2 Pico 本体 Type-C；确认 HFP-LINK 在运行档、`STATE.TXT` 显示 `write successful !!!`、串口参数为 115200 8N1 |
 
 Windows 和 WSL 流程见[星空 C2 Pico 快速上手](quickstart2.md)；命令和参数细节见 [`ecos` 命令行工具](cli.md)。
